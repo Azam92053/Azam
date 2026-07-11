@@ -1,5 +1,5 @@
 <h1 align="center">Hi 👋, I'm Azam</h1>
-<h3 align="center">A passionate Full Stack Developer | Java & Spring Boot Enthusiast | Lifelong Learner</h3>
+<h3 align="center"> Full Stack Developer | Backend Developer | Java & Spring Boot Dev</h3>
 
 <p align="center">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=2E9EF7&center=true&vCenter=true&width=500&lines=Building+with+Java+%26+Spring+Boot;Full+Stack+Developer+in+Progress;Always+Learning%2C+Always+Building" alt="Typing SVG" />
@@ -17,7 +17,7 @@
 
 - 🎓 I'm currently a **student**, learning full stack development
 - 💻 Focused on **Java, Spring Boot**, and modern web technologies
-- 🌱 Currently deepening my skills in **Spring Boot, REST APIs, and databases**
+- 🌱 Currently deepening my skills in **Java, Spring Boot, REST APIs, and databases**
 - 🤝 Open to internships, collaborations, and entry-level opportunities
 - ⚡ Fun fact: I enjoy turning ideas into working applications, one commit at a time
 
@@ -26,7 +26,7 @@
 ### 🛠️ Tech Stack
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=java,spring,mysql,postgres,html,css,js,react,git,github,postman,idea" />
+  <img src="https://skillicons.dev/icons?i=java,spring,mysql,postgres,html,css,js,react,git,github,postman,idea,androidstudio,vscode,docker" />
 </p>
 </br>
 <b>Languages :</b> Java, JavaScript, SQL, HTML, CSS </br> </br>
