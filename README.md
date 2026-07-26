@@ -26,7 +26,7 @@
 ### 🛠️ Tech Stack
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=java,spring,mysql,postgres,html,css,js,react,git,github,postman,idea,androidstudio,vscode,docker" />
+  <img src="https://skillicons.dev/icons?i=java,spring,mysql,postgres,html,css,js,react,git,github,postman,idea,androidstudio,vscode,docker,hibernate" />
 </p>
 </br>
 <b>Languages :</b> Java, JavaScript, SQL, HTML, CSS </br> </br>
